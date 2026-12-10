@@ -1,0 +1,17 @@
+# anima — медитації та сон
+
+> anima — мобільний застосунок медитацій українською мовою для iPhone та Android. Медитації для сну, від стресу і тривоги, для самооцінки, дихальні практики, фокус, стосунки, афірмація дня, щоденник настрою та вдячності. Медитації розроблені разом із практикуючим психологом. Без реєстрації, особисті дані не збираються. 7 днів безкоштовно, далі місячна підписка; ціна залежить від країни.
+
+## Завантажити
+- [App Store](https://apps.apple.com/app/id6812392062)
+- [Google Play](https://play.google.com/store/apps/details?id=com.irynaferenchuk.anima)
+
+## Сторінки
+- [Головна: що є в anima, ціна, питання](index.html)
+- [Як швидко заспокоїтись, коли накриває тривога](statti/yak-shvydko-zaspokoitys.html)
+- [Новини з дому і тривога: як читати й не потонути](statti/novyny-i-tryvoha.html)
+- [Як заснути, коли голова не вимикається](statti/yak-zasnuty-koly-tryvozhno.html)
+- [Внутрішній критик: як перестати себе гнобити](statti/vnutrishnii-krytyk.html)
+- [Вигорання: як розпізнати і що робити](statti/vyhorannia.html)
+- [Щоденник вдячності: як вести і що кажуть дослідження](statti/shchodennyk-vdiachnosti.html)
+- [Афірмації: чи працюють і як їх обирати](statti/afirmatsii-chy-pratsiuiut.html)
